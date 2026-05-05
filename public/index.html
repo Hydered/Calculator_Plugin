@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Калькулятор</title>
+  <link rel="stylesheet" href="/public/styles.css" />
+</head>
+
+<body>
+  <main class="layout">
+    <section class="card hero">
+      <p class="eyebrow">Онлайн-калькулятор</p>
+      <h1>Калькулятор</h1>
+      <p class="subtitle">
+        Выберите операцию, введите числа и получите результат.
+      </p>
+    </section>
+
+    <section class="card">
+      <label for="operation">Операция</label>
+      <select id="operation"></select>
+      <p id="operation-meta" class="meta"></p>
+
+      <div class="row">
+        <div id="arg1-wrap">
+          <label for="arg1">Число 1</label>
+          <input id="arg1" type="number" step="any" placeholder="Например, 25" />
+        </div>
+        <div id="arg2-wrap">
+          <label for="arg2">Число 2</label>
+          <input id="arg2" type="number" step="any" placeholder="Например, 5" />
+        </div>
+      </div>
+
+      <button id="calculate">Вычислить</button>
+
+      <div class="status-wrap">
+        <p id="message" class="message"></p>
+        <p id="result" class="result"></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="/public/app.js"></script>
+</body>
+
+</html>
